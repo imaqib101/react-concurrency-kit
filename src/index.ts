@@ -109,3 +109,9 @@ export {
 
 export * from './hooks/useNetworkStatus';
 
+export {
+  useIntersectionObserver,
+  type UseIntersectionObserverOptions,
+  type UseIntersectionObserverReturn,
+} from './hooks/useIntersectionObserver';
+
