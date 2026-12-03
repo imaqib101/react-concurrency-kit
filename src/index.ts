@@ -64,6 +64,10 @@ export {
 } from './hooks/usePrevious';
 
 export {
+  usePreviousDistinct,
+} from './hooks/usePreviousDistinct';
+
+export {
   useToggle,
 } from './hooks/useToggle';
 
@@ -114,4 +118,3 @@ export {
   type UseIntersectionObserverOptions,
   type UseIntersectionObserverReturn,
 } from './hooks/useIntersectionObserver';
-
