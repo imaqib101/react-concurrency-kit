@@ -118,3 +118,9 @@ export {
   type UseIntersectionObserverOptions,
   type UseIntersectionObserverReturn,
 } from './hooks/useIntersectionObserver';
+
+export {
+  useAbortController,
+  type UseAbortControllerOptions,
+  type UseAbortControllerReturn,
+} from './hooks/useAbortController';

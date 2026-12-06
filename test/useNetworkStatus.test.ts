@@ -3,8 +3,6 @@ import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { useNetworkStatus } from '../src/hooks/useNetworkStatus';
 
 describe('useNetworkStatus', () => {
-  const originalOnLine = navigator.onLine;
-
   beforeEach(() => {
     vi.spyOn(navigator, 'onLine', 'get').mockReturnValue(true);
   });
