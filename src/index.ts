@@ -124,3 +124,11 @@ export {
   type UseAbortControllerOptions,
   type UseAbortControllerReturn,
 } from './hooks/useAbortController';
+
+export {
+  useSemaphore,
+  SemaphoreQueueFullError,
+  SemaphoreCancelledError,
+  type UseSemaphoreOptions,
+  type UseSemaphoreReturn,
+} from './hooks/useSemaphore';
